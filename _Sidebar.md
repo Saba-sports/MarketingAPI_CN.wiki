@@ -21,7 +21,6 @@
 - [GetMarkets](/Saba-sports/MarketingAPI_CN/wiki/GetMarkets)
 - [GetOutrights](/Saba-sports/MarketingAPI_CN/wiki/GetOutrights)
 - [GetPromotions](/Saba-sports/MarketingAPI_CN/wiki/GetPromotions)
-- [GetStreaming](/Saba-sports/MarketingAPI_CN/wiki/GetStreaming)
 
 ### Reference
 - [Sport Table (体育项目对照表)](/Saba-sports/MarketingAPI_CN/wiki/Sport-Table)
