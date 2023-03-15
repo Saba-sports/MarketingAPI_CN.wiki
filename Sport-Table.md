@@ -44,6 +44,8 @@
 | 43 |E Sports | 电子竞技 |
 | 44 |Muay Thai | 泰拳 |
 | 45 |BeachVolleyball | 沙滩排球 |
+| 48 |Sepak Rakraw | 沙滩排球 |
+| 53 |Chess | 西洋棋 |
 | 55 |Finance | 金融 |
 | 56 |Lotto | 乐透 |
 | 99 |Other Sports | 其他 |
