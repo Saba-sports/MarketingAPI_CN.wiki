@@ -18,6 +18,7 @@
 - [GetSports](/Saba-sports/MarketingAPI_CN/wiki/GetSports)
 - [GetLeagues](/Saba-sports/MarketingAPI_CN/wiki/GetLeagues)
 - [GetEvents](/Saba-sports/MarketingAPI_CN/wiki/GetEvents)
+- [GetMarkets](/Saba-sports/MarketingAPI_CN/wiki/GetMarkets)
 - [GetOutrights](/Saba-sports/MarketingAPI_CN/wiki/GetOutrights)
 - [GetPromotions](/Saba-sports/MarketingAPI_CN/wiki/GetPromotions)
 
