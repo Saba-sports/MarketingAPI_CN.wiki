@@ -18,9 +18,9 @@
 - [GetSports](/Saba-sports/MarketingAPI_CN/wiki/GetSports)
 - [GetLeagues](/Saba-sports/MarketingAPI_CN/wiki/GetLeagues)
 - [GetEvents](/Saba-sports/MarketingAPI_CN/wiki/GetEvents)
-- [GetMarkets](/Saba-sports/MarketingAPI_CN/wiki/GetMarkets)
 - [GetOutrights](/Saba-sports/MarketingAPI_CN/wiki/GetOutrights)
 - [GetPromotions](/Saba-sports/MarketingAPI_CN/wiki/GetPromotions)
+- [GetStreaming](/Saba-sports/MarketingAPI_CN/wiki/GetStreaming)
 
 ### Reference
 - [Sport Table (体育项目对照表)](/Saba-sports/MarketingAPI_CN/wiki/Sport-Table)
