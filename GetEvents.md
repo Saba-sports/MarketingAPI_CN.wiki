@@ -105,9 +105,9 @@ Authorization: Bearer {JWT token}
 |basketballInfo|BasketballInfo|篮球相关信息|No|—|
 |baseballInfo|BaseballInfo|棒球相关信息|No|—|
 |volleyballInfo|VolleyballInfo|排球相关信息|No|—|
-|footballInfo|FootballInfo|Specifies the information of the Football.|No|—|
-|tableTennisInfo|TableTennisInfo|Specifies the information of the TableTennisInfo.|No|—|
-|badmintonInfo|BadmintonInfo|Specifies the information of the BadmintonInfo.|No|—|
+|footballInfo|FootballInfo|美式足球相关信息|No|—|
+|tableTennisInfo|TableTennisInfo|桌球相关信息|No|—|
+|badmintonInfo|BadmintonInfo|羽球相关信息|No|—|
 #### **TeamInfo**
 ```
 {
