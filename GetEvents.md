@@ -64,7 +64,10 @@ Authorization: Bearer {JWT token}
 	"eSportInfo": ESportInfo | null,
         "basketballInfo": BasketballInfo | null,
         "baseballInfo": BaseballInfo | null,
-        "volleyBallInfo": VolleyballInfo | null
+        "volleyBallInfo": VolleyballInfo | null,
+        "footballInfo": FootballInfo | null,
+        "tableTennisInfo": TableTennisInfo | null,
+        "badmintonInfo": BadmintonInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -102,6 +105,9 @@ Authorization: Bearer {JWT token}
 |basketballInfo|BasketballInfo|篮球相关信息|No|—|
 |baseballInfo|BaseballInfo|棒球相关信息|No|—|
 |volleyballInfo|VolleyballInfo|排球相关信息|No|—|
+|footballInfo|FootballInfo|Specifies the information of the Football.|No|—|
+|tableTennisInfo|TableTennisInfo|Specifies the information of the TableTennisInfo.|No|—|
+|badmintonInfo|BadmintonInfo|Specifies the information of the BadmintonInfo.|No|—|
 #### **TeamInfo**
 ```
 {
@@ -296,7 +302,77 @@ Authorization: Bearer {JWT token}
 |awayCurrentPoint|int|客队目前比分|No|—|
 |playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
 |latestLivePeriod|int|目前进行的节数|No|—|
-
+#### **FootballInfo**
+```
+{
+    "homeGameScore": int[],
+    "awayGameScore": int[],
+    "homeCurrentPoint":int,
+    "awayCurrentPoint":int,
+    "homeOverTimeScore":int, 
+    "awayOverTimeScore":int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|homeCurrentPoint|int|主队目前比分|No|—|
+|awayCurrentPoint|int|客队目前比分|No|—|
+|homeOverTimeScore|int|主隊延長賽比分|No|—|
+|awayOverTimeScore|int|客隊延長賽比分|No|—|
+#### **TableTennisInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+        "homeCurrentPoint":int,
+	"awayCurrentPoint":int,
+	"homeSetScore":int,
+	"awaySetScore":int,
+        "isRain":bool,
+        "playerInjury":int,
+        "CurrentSet":int,
+	"currentServe":int 
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|homeCurrentPoint|int|主队目前比分|No|—|
+|awayCurrentPoint|int|客队目前比分|No|—|
+|homeSetScore|int|主队获得盘数|No|—|
+|awaySetScore|int|客队获得盘数|No|—|
+|isRain|bool|是否为雨天|No|—|
+|playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
+|CurrentSet|int|目前盘数|No|—|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
+#### **BadmintonInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+        "homeCurrentPoint":int,
+	"awayCurrentPoint":int,
+	"homeSetScore":int,
+	"awaySetScore":int,
+        "playerInjury":int,
+        "CurrentSet":int,
+	"currentServe":int 
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|homeCurrentPoint|int|主队目前比分|No|—|
+|awayCurrentPoint|int|客队目前比分|No|—|
+|homeSetScore|int|主队获得盘数|No|—|
+|awaySetScore|int|客队获得盘数|No|—|
+|playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
+|CurrentSet|int|目前盘数|No|—|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
 ### **Market**
 ```
 {
