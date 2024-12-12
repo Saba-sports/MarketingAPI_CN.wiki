@@ -67,7 +67,11 @@ Authorization: Bearer {JWT token}
         "volleyBallInfo": VolleyballInfo | null,
         "footballInfo": FootballInfo | null,
         "tableTennisInfo": TableTennisInfo | null,
-        "badmintonInfo": BadmintonInfo | null
+        "badmintonInfo": BadmintonInfo | null,
+        "kabaddiInfo": KabaddiInfo | null,
+        "leagueGroupingSort": string | null,
+        "leagueGroupingName": string | null,
+        "leagueGroupingId": string | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -108,6 +112,11 @@ Authorization: Bearer {JWT token}
 |footballInfo|FootballInfo|美式足球相关信息|No|—|
 |tableTennisInfo|TableTennisInfo|桌球相关信息|No|—|
 |badmintonInfo|BadmintonInfo|羽球相关信息|No|—|
+|kabaddiInfo|KabaddiInfo|卡巴迪相关信息|No|—|
+|leagueGroupingSort|string|联赛群组排序|No|-|
+|leagueGroupingName|string|联赛群组名称|No|-|
+|leagueGroupingId|string|联赛群组编号|No|-|
+
 #### **TeamInfo**
 ```
 {
